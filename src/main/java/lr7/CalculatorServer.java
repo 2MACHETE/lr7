@@ -65,7 +65,7 @@ public class CalculatorServer {
                         response = "ЭХО (перевернуто): " + new StringBuilder(inputLine).reverse().toString();
                         break;
                     case 5:
-                        response = "ЭХО: " + inputLine;
+                        response = "ЭХО: " + inputLine.toUpperCase();
                         break;
                     case 6:
                         response = countWordsResponse(inputLine);
